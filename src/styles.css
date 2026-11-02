@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Lora:ital,wght@1,400;1,500;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-near-black: #090909;
+  --color-almost-white: #f7f9fa;
+  --color-soft-white: #f0f0f0;
+  --color-steel: #828384;
+  --color-graphite: #474747;
+  --color-iron: #423738;
+  --color-ash: #6b6b6b;
+  --color-signal-violet: #af50ff;
+  --color-lavender-mist: #e1bdff;
+
+  --font-whyte-inktrap: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-whyte-inktrap-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-grandslang: 'Lora', Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --radius-cards: 19.2px;
+  --radius-pills: 1584px;
+  --radius-buttons: 8px;
+  --radius-smallcontrols: 6px;
+
+  --surface-void-canvas: #090909;
+  --surface-translucent-panel: rgba(51, 50, 72, 0.7);
+  --surface-iron-wash: #423738;
+  --surface-violet-bloom: #af50ff;
+}
+
+html, body {
+  background-color: #090909;
+  color: #f7f9fa;
+  font-family: var(--font-whyte-inktrap);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Stamped Section Heading: 74px uppercase with 0.2em tracking */
+.section-stamp {
+  font-family: var(--font-whyte-inktrap-mono);
+  letter-spacing: 0.2em;
+  color: var(--color-soft-white);
+  text-transform: uppercase;
+  line-height: 0.9;
+}
+
+/* Display Serif Italic for Hero moments */
+.font-display-italic {
+  font-family: var(--font-grandslang);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.font-stamp-mono {
+  font-family: var(--font-whyte-inktrap-mono);
+}
+
+/* Frosted Nav Bar */
+.frosted-nav {
+  background-color: rgba(51, 50, 72, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(107, 107, 107, 0.4);
+}
+
+/* Hairline border utility */
+.hairline-border {
+  border: 1px solid rgba(247, 249, 250, 0.15);
+}
+
+.hairline-divider {
+  border-bottom: 1px solid rgba(247, 249, 250, 0.1);
+}
+
+/* Scrollbar styling for dark terminal */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+::-webkit-scrollbar-thumb {
+  background: #474747;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #af50ff;
+}
