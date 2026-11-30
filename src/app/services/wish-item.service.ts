@@ -51,4 +51,3 @@ export class WishItemService {
     return this.http.delete<void>(`${this.API_URL}/${id}`);
   }
 }
-

@@ -11,6 +11,9 @@ export interface WishItem {
   estimatedPrice?: number;
   priority: Priority;
   status: ItemStatus;
+  store?: string;
+  shippingInfo?: string;
+  category?: string;
   createdAt: string;
   updatedAt: string;
 }
@@ -23,6 +26,9 @@ export interface WishItemRequest {
   estimatedPrice?: number;
   priority: Priority;
   status: ItemStatus;
+  store?: string;
+  shippingInfo?: string;
+  category?: string;
 }
 
 export interface PageResponse<T> {
@@ -40,8 +46,8 @@ export interface ItemFilters {
   search?: string;
   priority?: Priority | '';
   status?: ItemStatus | '';
+  category?: string;
   page?: number;
   size?: number;
   sort?: string;
 }
-

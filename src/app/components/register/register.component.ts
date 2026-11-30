@@ -17,31 +17,31 @@ import { AuthService } from '../../services/auth.service';
           <div class="inline-flex items-center gap-2 mb-6">
             <span class="w-2 h-2 rounded-full bg-signal-violet shadow-violet-glow"></span>
             <span class="font-stamp-mono text-xs uppercase tracking-stamp text-soft-white">
-              N E W   A C C O U N T   I N I T
+              C A D A S T R O   D E   U S U Á R I O
             </span>
           </div>
 
           <h1 class="text-5xl sm:text-6xl lg:text-7xl font-whyte font-normal leading-[1.05] tracking-tight mb-4">
-            <span class="font-display-italic text-almost-white block text-6xl sm:text-7xl lg:text-8xl">Create</span>
-            your personal wishlist.
+            <span class="font-display-italic text-almost-white block text-6xl sm:text-7xl lg:text-8xl">Crie</span>
+            seu catálogo pessoal.
           </h1>
 
           <p class="text-steel text-lg font-light max-w-lg mb-8 leading-relaxed">
-            Gain full control over your future acquisitions. Organize priority tiers, store reference links, and track prices.
+            Tenha controle total sobre as suas metas e desejos. Organize níveis de prioridade, links de lojas, prazos de frete e custos estimados.
           </p>
 
           <div class="grid grid-cols-3 gap-4 max-w-md">
             <div class="p-4 rounded-cards hairline-border bg-white/[0.02]">
               <span class="text-xs font-stamp-mono text-steel block">01</span>
-              <span class="text-xs text-almost-white font-medium mt-1 block">JWT Secure</span>
+              <span class="text-xs text-almost-white font-medium mt-1 block">Autenticação JWT</span>
             </div>
             <div class="p-4 rounded-cards hairline-border bg-white/[0.02]">
               <span class="text-xs font-stamp-mono text-signal-violet block">02</span>
-              <span class="text-xs text-almost-white font-medium mt-1 block">PostgreSQL</span>
+              <span class="text-xs text-almost-white font-medium mt-1 block">Segurança BCrypt</span>
             </div>
             <div class="p-4 rounded-cards hairline-border bg-white/[0.02]">
               <span class="text-xs font-stamp-mono text-steel block">03</span>
-              <span class="text-xs text-almost-white font-medium mt-1 block">Real-time</span>
+              <span class="text-xs text-almost-white font-medium mt-1 block">Sincronização</span>
             </div>
           </div>
         </div>
@@ -53,11 +53,11 @@ import { AuthService } from '../../services/auth.service';
 
             <div class="flex items-center justify-between pb-6 mb-6 hairline-divider">
               <div>
-                <span class="font-stamp-mono text-[10px] uppercase tracking-label text-steel block">SIGN UP</span>
-                <h2 class="text-xl font-medium text-almost-white mt-1">Enroll Profile</h2>
+                <span class="font-stamp-mono text-[10px] uppercase tracking-label text-steel block">NOVA CONTA</span>
+                <h2 class="text-xl font-medium text-almost-white mt-1">Criar Perfil</h2>
               </div>
               <span class="text-xs font-stamp-mono px-2.5 py-1 rounded-pills bg-white/[0.04] text-lavender-mist border border-white/10">
-                v1.0.0
+                ACESSO LIVRE
               </span>
             </div>
 
@@ -69,12 +69,12 @@ import { AuthService } from '../../services/auth.service';
             <form [formGroup]="registerForm" (ngSubmit)="onSubmit()" class="space-y-4">
               <div>
                 <label class="block text-xs uppercase tracking-label font-whyte text-steel mb-1.5">
-                  Full Name
+                  Nome Completo
                 </label>
                 <input
                   type="text"
                   formControlName="name"
-                  placeholder="Lucas"
+                  placeholder="ex: Lucas Silva"
                   class="w-full px-4 py-3 rounded-buttons bg-white/[0.03] border border-white/15 text-almost-white placeholder:text-graphite text-sm focus:outline-none focus:border-signal-violet focus:ring-1 focus:ring-signal-violet transition-all"
                   [ngClass]="{'border-red-500/50': isFieldInvalid('name')}"
                 />
@@ -85,12 +85,12 @@ import { AuthService } from '../../services/auth.service';
 
               <div>
                 <label class="block text-xs uppercase tracking-label font-whyte text-steel mb-1.5">
-                  E-mail Address
+                  E-mail
                 </label>
                 <input
                   type="email"
                   formControlName="email"
-                  placeholder="lucas@wishlist.io"
+                  placeholder="lucas@exemplo.com.br"
                   class="w-full px-4 py-3 rounded-buttons bg-white/[0.03] border border-white/15 text-almost-white placeholder:text-graphite text-sm focus:outline-none focus:border-signal-violet focus:ring-1 focus:ring-signal-violet transition-all"
                   [ngClass]="{'border-red-500/50': isFieldInvalid('email')}"
                 />
@@ -101,7 +101,7 @@ import { AuthService } from '../../services/auth.service';
 
               <div>
                 <label class="block text-xs uppercase tracking-label font-whyte text-steel mb-1.5">
-                  Passcode (min. 6 characters)
+                  Senha (mínimo 6 caracteres)
                 </label>
                 <input
                   type="password"
@@ -117,7 +117,7 @@ import { AuthService } from '../../services/auth.service';
 
               <div>
                 <label class="block text-xs uppercase tracking-label font-whyte text-steel mb-1.5">
-                  Confirm Passcode
+                  Confirmar Senha
                 </label>
                 <input
                   type="password"
@@ -137,12 +137,12 @@ import { AuthService } from '../../services/auth.service';
                 [disabled]="isLoading"
                 class="w-full mt-3 py-3.5 px-6 rounded-buttons bg-signal-violet text-white font-whyte font-medium text-sm tracking-wide shadow-violet-glow hover:opacity-90 disabled:opacity-50 transition-all flex items-center justify-center gap-2">
                 <span *ngIf="isLoading" class="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
-                <span>{{ isLoading ? 'Creating Account...' : 'Initialize Vault Account →' }}</span>
+                <span>{{ isLoading ? 'Cadastrando Perfil...' : 'Criar Minha Conta →' }}</span>
               </button>
             </form>
 
             <div class="mt-8 pt-6 hairline-divider text-center text-xs text-steel">
-              Já possui conta no terminal?
+              Já possui uma conta?
               <a routerLink="/login" class="text-almost-white underline hover:text-lavender-mist ml-1 transition-colors">
                 Fazer login
               </a>

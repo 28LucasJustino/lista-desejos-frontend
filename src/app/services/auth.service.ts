@@ -51,12 +51,26 @@ export class AuthService {
     return this.currentUserSubject.value;
   }
 
+  public isAdmin(): boolean {
+    return this.currentUserSubject.value?.role === 'ADMIN';
+  }
+
+  public updateLocalUserName(name: string): void {
+    const current = this.currentUserSubject.value;
+    if (current) {
+      const updated: User = { ...current, name };
+      localStorage.setItem(this.USER_KEY, JSON.stringify(updated));
+      this.currentUserSubject.next(updated);
+    }
+  }
+
   private handleAuthSuccess(response: AuthResponse): void {
     localStorage.setItem(this.TOKEN_KEY, response.token);
     const user: User = {
       id: response.userId,
       name: response.name,
-      email: response.email
+      email: response.email,
+      role: response.role
     };
     localStorage.setItem(this.USER_KEY, JSON.stringify(user));
     this.currentUserSubject.next(user);
@@ -72,4 +86,3 @@ export class AuthService {
     }
   }
 }
-

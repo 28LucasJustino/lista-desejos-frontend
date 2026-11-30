@@ -9,9 +9,9 @@ import { Component, OnInit, OnDestroy } from '@angular/core';
         <!-- Left: Stamp Label with + icon -->
         <div class="flex items-center gap-3">
           <span class="text-almost-white text-base font-mono">+</span>
-          <span class="text-almost-white text-xs uppercase tracking-[0.1em]">Wishlist Terminal</span>
+          <span class="text-almost-white text-xs uppercase tracking-[0.1em]">Wishlist Premium</span>
           <span class="text-graphite">/</span>
-          <span class="text-xs tracking-[0.05em] text-ash">Encrypted Desires Database</span>
+          <span class="text-xs tracking-[0.05em] text-ash">Catálogo Pessoal de Desejos</span>
         </div>
 
         <!-- Right: GPS Coordinate Stamp & Signal Violet beacon -->
@@ -25,15 +25,15 @@ import { Component, OnInit, OnDestroy } from '@angular/core';
   `
 })
 export class FooterComponent implements OnInit, OnDestroy {
-  coordinate = '38.7223° N, 9.1393° W';
+  coordinate = '23.5505° S, 46.6333° W';
   private timer: any;
 
   ngOnInit(): void {
-    // Subtle coordinate drift simulation to feel alive like a live GPS terminal
+    // Coordinate drift simulation (São Paulo coordinates)
     this.timer = setInterval(() => {
       const latOffset = (Math.random() * 0.0008 - 0.0004).toFixed(4);
       const lonOffset = (Math.random() * 0.0008 - 0.0004).toFixed(4);
-      this.coordinate = `38.${(7223 + parseFloat(latOffset)).toFixed(0)}° N, 9.${(1393 + parseFloat(lonOffset)).toFixed(0)}° W`;
+      this.coordinate = `23.${(5505 + parseFloat(latOffset)).toFixed(0)}° S, 46.${(6333 + parseFloat(lonOffset)).toFixed(0)}° W`;
     }, 5000);
   }
 
